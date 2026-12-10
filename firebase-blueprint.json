@@ -1,0 +1,33 @@
+{
+  "collections": [
+    {
+      "name": "config",
+      "type": "collection",
+      "documentId": "{configId}",
+      "fields": {
+        "initialBalance": "number",
+        "selectedFirmId": "string"
+      },
+      "rules": {
+        "read": "true",
+        "write": "true"
+      }
+    },
+    {
+      "name": "trades",
+      "type": "collection",
+      "documentId": "{tradeId}",
+      "fields": {
+        "id": "string",
+        "pnl": "number",
+        "balanceAfter": "number",
+        "date": "string",
+        "createdAt": "timestamp"
+      },
+      "rules": {
+        "read": "true",
+        "write": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "database": "ai-studio-remixremixremixf-89e00878-be77-4cf0-b758-9e4d71974c70",
+    "rules": "firestore.rules"
+  }
+}

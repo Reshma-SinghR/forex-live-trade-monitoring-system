@@ -1,0 +1,5 @@
+#!/bin/bash
+sed -i 's/resultsMsg += `   🐐 \*Goat Funded Trader (\$5k | 1:100)\*\\n`;/resultsMsg += `   🧠 *Adam Core Signal*\\n`;/g' server/auto-trade.ts
+sed -i 's/resultsMsg += `   Lot Size: ${lotSize.toFixed(2)}\\n`;/resultsMsg += `   Trade Executed on Platform\\n`;/g' server/auto-trade.ts
+sed -i 's/resultsMsg += `   Market Execution! Entry: ${formatPrice(pair, scalpResult.entry!)}, SL: ${formatPrice(pair, scalpResult.sl!)}, TP: ${formatPrice(pair, scalpResult.tp1!)}\\n\\n`;/resultsMsg += `   Entry: ${formatPrice(pair, scalpResult.entry!)}, SL: ${formatPrice(pair, scalpResult.sl!)}, TP: ${formatPrice(pair, scalpResult.tp1!)}\\n\\n`;/g' server/auto-trade.ts
+sed -i 's/resultsMsg += `   Market Execution! Entry: ${formatPrice(pair, swingResult.entry!)}, SL: ${formatPrice(pair, swingResult.sl!)}, TP: ${formatPrice(pair, swingResult.tp1!)}\\n\\n`;/resultsMsg += `   Entry: ${formatPrice(pair, swingResult.entry!)}, SL: ${formatPrice(pair, swingResult.sl!)}, TP: ${formatPrice(pair, swingResult.tp1!)}\\n\\n`;/g' server/auto-trade.ts

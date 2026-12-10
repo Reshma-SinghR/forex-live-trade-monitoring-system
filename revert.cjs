@@ -1,0 +1,3 @@
+const { execSync } = require('child_process');
+execSync('git checkout -- components/AIAssistant.tsx components/AnalyzerView.tsx components/DeepScanView.tsx components/DemoTradingView.tsx components/EconomicCalendar.tsx components/HighConfluenceView.tsx components/JournalView.tsx components/LibraryView.tsx components/LiveMarketView.tsx components/LucaEducationalWidget.tsx components/LucaProtocolView.tsx components/LucaVoice.tsx components/PatternDNAView.tsx components/PropFirmView.tsx components/RiskDeskView.tsx components/SentinelView.tsx components/SettingsView.tsx components/StageTwoNeuralView.tsx components/TradeModal.tsx test-api.ts test-model.ts vite.config.ts');
+console.log('Reverted files');
